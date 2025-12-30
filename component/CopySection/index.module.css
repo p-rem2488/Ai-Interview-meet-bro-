@@ -1,0 +1,18 @@
+.copyContainer {
+  @apply flex flex-col absolute text-white border border-white rounded p-2;
+  left: 20px;
+  top: 20px;
+  z-index: 10;
+
+  hr {
+    @apply my-1;
+  }
+
+  .copyHeading {
+    @apply text-base;
+  }
+
+  .copyDescription {
+    @apply flex items-center text-sm;
+  }
+}

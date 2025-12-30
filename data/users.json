@@ -1,0 +1,26 @@
+[
+  {
+    "id": "1",
+    "name": "Demo User",
+    "email": "user@example.com",
+    "password": "password"
+  },
+  {
+    "id": "49e432d2-312b-4378-9524-ee21a80320f6",
+    "email": "ram@gmail.com",
+    "password": "password",
+    "name": "ram"
+  },
+  {
+    "id": "22ab4ddf-6b8f-4877-a262-f3fffc6b0f3b",
+    "email": "Vmnn@ac.in",
+    "password": "Vmn@4321",
+    "name": "Vmnnn"
+  },
+  {
+    "id": "d3907787-23b5-4803-840a-fde80aef3f31",
+    "email": "vmnnn@ac.in",
+    "password": "Vmn@1234",
+    "name": "Vmn"
+  }
+]

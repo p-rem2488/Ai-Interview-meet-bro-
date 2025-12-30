@@ -1,0 +1,39 @@
+.playerContainer {
+  @apply relative overflow-hidden mb-5 h-full;
+}
+
+.active {
+  @apply rounded-lg;
+}
+
+.notActive {
+  @apply rounded-md h-min;
+  width: 200px;
+  -webkit-box-shadow: 0px 0px 11px -1px rgba(0, 0, 0, 0.75);
+  -moz-box-shadow: 0px 0px 11px -1px rgba(0, 0, 0, 0.75);
+  box-shadow: 0px 0px 11px -1px rgba(0, 0, 0, 0.75);
+}
+
+.icon {
+  @apply text-white absolute right-2 bottom-2;
+}
+
+.user {
+  @apply text-white;
+}
+
+.notPlaying {
+  @apply flex items-center justify-center;
+}
+
+.nameOverlay {
+  @apply absolute bottom-2 left-2 text-white text-sm font-medium bg-black/50 px-2 py-1 rounded flex items-center gap-2;
+}
+
+.voiceBadge {
+  @apply text-xs px-1.5 py-0.5 rounded bg-green-500/80;
+}
+
+.voiceBadge.artificial {
+  @apply bg-red-500/80 animate-pulse;
+}
